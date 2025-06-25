@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+python-docx
+fpdf
+markdown
+python-dotenv
+agno
+
